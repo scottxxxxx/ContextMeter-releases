@@ -1,0 +1,10 @@
+{
+  "version": "1.1.0",
+  "build": "2026.11.28.1954",
+  "published": "2026-11-28",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.0/ContextMeter-1.1.0.zip",
+  "sha256": "58a7fb15e79e0a5ec553b7ae014461eadc4a0c75fceb7ed8573de8b086cb9073",
+  "size": 5035569,
+  "minimumSystem": "14.0",
+  "notes": "**ContextMeter talks.** Turn it on in Settings, Voice.\n\nWhen a session starts waiting on you, ContextMeter says which one and what it's asking, once per ask. AirPods and the media keys control it: squeeze once to pause, twice for the next item, three times to replay.\n\n**Read all open** in the panel reads every session that's waiting on you, one at a time. The Heard list keeps the last 100 things it said, so you can play any of them again.\n\n**Read the reply aloud.** Right-click a Claude pane in tmux, or a row in the panel, to hear the latest reply instead of reading it. Code blocks are skipped and links are shortened, so it sounds like a person talking.\n\n**Answer by voice** (off until you turn it on). After an item is read, say \"yes\", \"no\", \"option two\" or \"reply, ship it\". ContextMeter reads back exactly what it will send and to which session, and sends only after you say \"confirm\" and the prompt on screen hasn't changed. Recognition runs on your Mac; no audio leaves it.\n\n**Updates find you.** From this version on, ContextMeter checks for new releases a few times a day and offers them here, with notes like these. Nothing installs until you click Update, and only a build signed by the same developer and notarized by Apple is used. You can turn the check off in Settings, Updates."
+}
