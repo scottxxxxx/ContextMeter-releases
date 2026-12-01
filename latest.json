@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "build": "2026.11.29.1244",
-  "published": "2026-11-29",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.1/ContextMeter-1.1.1.zip",
-  "sha256": "5294937a2bb06f4cfd624d684f75e637eeb1c4d2e2b42534bbcb021ab519d0be",
-  "size": 5153295,
+  "version": "1.1.2",
+  "build": "2026.12.01.1259",
+  "published": "2026-12-01",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.2/ContextMeter-1.1.2.zip",
+  "sha256": "dd510e657b63d1986c97d292bf790a0b39f30ac1944b8bb4f6a9b624b3b9ac17",
+  "size": 5239863,
   "minimumSystem": "14.0",
-  "notes": "**An inbox at the top of the panel.** Every session that's waiting on you gets a card at the very top: what it asked, in full, with a reply box already open under it. Type your answer and press Return, and it goes straight to that session without opening its terminal. A permission prompt gets Yes and No buttons. Each card can also read itself aloud, take you to the session's terminal, or show it in the list.\n\n**Done sessions count too.** A session that finishes its work without asking anything gets a card marked \"is done\" with the last thing it said, so you can tell it what's next from the same place. It stays until that session starts working again, or you clear it with its x.\n\n**Your typing is kept.** A reply you've typed but not sent stays in its box when the panel closes, or even when the app restarts. The round x at the end of the box clears it if you want to start over.\n\n**Audio controls while it reads.** Whenever ContextMeter is reading something out, a bar at the top has back to the previous one, back 15 seconds, pause, ahead 15 seconds, next and stop. Control Center's 15 second buttons work too.\n\n**Sessions it couldn't reach.** Some sessions didn't record which tmux pane they run in, so clicking them didn't jump to them and replies had nowhere to go. ContextMeter now finds their pane on its own."
+  "notes": "**Easier to read.** The panel now sits on a solid background instead of a see-through one, so the text no longer washes out against whatever is behind it. Everything in the panel is about 25% bigger, and the faintest grey text is darker. Settings, Text, Text size has Standard, Large, Larger and Largest if you want it bigger or smaller still.\n\n**Room to read your reply.** The reply box in the inbox grows to five lines as you type, so you can read a long answer back before sending it.\n\n**Suggested replies.** When Claude Code is suggesting a next message in a session's prompt, that suggestion now appears in the session's inbox reply box. Send it as is, or change it and send what you wrote. Clear it and it won't come back. Replies to those sessions used to be refused with \"already has text in it\" because of that suggestion; now what you send replaces it."
 }
