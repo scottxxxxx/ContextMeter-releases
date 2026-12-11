@@ -1,10 +1,10 @@
 {
-  "version": "1.1.2",
-  "build": "2026.12.01.1259",
-  "published": "2026-12-01",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.2/ContextMeter-1.1.2.zip",
-  "sha256": "dd510e657b63d1986c97d292bf790a0b39f30ac1944b8bb4f6a9b624b3b9ac17",
-  "size": 5239863,
+  "version": "1.1.3",
+  "build": "2026.12.11.1341",
+  "published": "2026-12-11",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.3/ContextMeter-1.1.3.zip",
+  "sha256": "4c4e4298f845e098d9c64227c6064cddd05eff5bbe90eb2a7e99bb9067569e41",
+  "size": 6264321,
   "minimumSystem": "14.0",
-  "notes": "**Easier to read.** The panel now sits on a solid background instead of a see-through one, so the text no longer washes out against whatever is behind it. Everything in the panel is about 25% bigger, and the faintest grey text is darker. Settings, Text, Text size has Standard, Large, Larger and Largest if you want it bigger or smaller still.\n\n**Room to read your reply.** The reply box in the inbox grows to five lines as you type, so you can read a long answer back before sending it.\n\n**Suggested replies.** When Claude Code is suggesting a next message in a session's prompt, that suggestion now appears in the session's inbox reply box. Send it as is, or change it and send what you wrote. Clear it and it won't come back. Replies to those sessions used to be refused with \"already has text in it\" because of that suggestion; now what you send replaces it."
+  "notes": "**Loops tab.** A new tab shows every /loop run on your Mac, whether it is still pacing itself and when it next wakes, and builds the next loop from a template. It also lists every live /goal with how many turns it has forced, and its title carries an orange warning sign when something needs a look.\n\n**Runaway goals.** A /goal that keeps forcing turns it can't finish (20 or more in an hour) gets an orange card at the top of the panel with Stage /goal clear and Go to its terminal, the menu bar blinks, and one notification says so.\n\n**Notifications open the session.** Clicking a ContextMeter notification now opens the panel on that session instead of Settings, and \"filling up\" warnings are no longer repeated every time the app restarts.\n\n**Context bars you can trust.** Each bar now measures against where Claude Code will actually condense the session, each row says where it last auto-compacted, and the tab row shows which compaction window is in use.\n\n**Crash recovery.** Sessions lost when iTerm or tmux crashes reopen on their own in their project's own iTerm profile, and a resumed session is no longer handed an old handoff note.\n\n**Smaller fixes.** The plan bars show the new week right after a reset, a long inbox scrolls instead of pushing the tabs off the top, the plan usage text is larger and easier to read, and new installs get a short welcome tour, with What's New after each update."
 }
