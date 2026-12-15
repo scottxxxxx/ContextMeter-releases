@@ -1,10 +1,10 @@
 {
-  "version": "1.1.3",
-  "build": "2026.12.11.1341",
-  "published": "2026-12-11",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.3/ContextMeter-1.1.3.zip",
-  "sha256": "4c4e4298f845e098d9c64227c6064cddd05eff5bbe90eb2a7e99bb9067569e41",
-  "size": 6264321,
+  "version": "1.1.4",
+  "build": "2026.12.15.1702",
+  "published": "2026-12-15",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.4/ContextMeter-1.1.4.zip",
+  "sha256": "79f619d5f7a16beefa02b694e63593191af5dffe3f4c4be9e723d6aa3588c354",
+  "size": 6616555,
   "minimumSystem": "14.0",
-  "notes": "**Loops tab.** A new tab shows every /loop run on your Mac, whether it is still pacing itself and when it next wakes, and builds the next loop from a template. It also lists every live /goal with how many turns it has forced, and its title carries an orange warning sign when something needs a look.\n\n**Runaway goals.** A /goal that keeps forcing turns it can't finish (20 or more in an hour) gets an orange card at the top of the panel with Stage /goal clear and Go to its terminal, the menu bar blinks, and one notification says so.\n\n**Notifications open the session.** Clicking a ContextMeter notification now opens the panel on that session instead of Settings, and \"filling up\" warnings are no longer repeated every time the app restarts.\n\n**Context bars you can trust.** Each bar now measures against where Claude Code will actually condense the session, each row says where it last auto-compacted, and the tab row shows which compaction window is in use.\n\n**Crash recovery.** Sessions lost when iTerm or tmux crashes reopen on their own in their project's own iTerm profile, and a resumed session is no longer handed an old handoff note.\n\n**Smaller fixes.** The plan bars show the new week right after a reset, a long inbox scrolls instead of pushing the tabs off the top, the plan usage text is larger and easier to read, and new installs get a short welcome tour, with What's New after each update."
+  "notes": "**Disk space warnings.** ContextMeter checks your free disk space once a minute. When it drops under your line (50 GB unless you change it in Settings, Alerts), you get one notification and a card at the top of the panel.\n\n**Clean up safely.** The cleanup window lists what can go without losing anything: old build folders git ignores, Xcode build caches, download caches, pre-commit's leftover patch files, and simulators that can no longer run. Each has a checkbox and a line on what it costs to get back. It fills in as it scans, and nothing is deleted until you click Clean Up and confirm.\n\n**Where the rest of your space went.** A \"Worth a look yourself\" list shows your big folders, virtual machines, downloads and any large hidden folder ContextMeter doesn't recognise, each with Show in Finder. It never deletes these.\n\n**Settings in tabs.** Settings is now split into General, Alerts, Sessions and App, so it's quicker to find things.\n\n**Smaller fixes.** The Agent Activity timeline has a key for its colours, opening Settings can no longer freeze the app, and a warm-up run is never reopened as a lost session."
 }
