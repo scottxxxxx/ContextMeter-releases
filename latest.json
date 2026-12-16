@@ -1,10 +1,10 @@
 {
-  "version": "1.1.5",
-  "build": "2026.12.16.1029",
+  "version": "1.1.6",
+  "build": "2026.12.16.1235",
   "published": "2026-12-16",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.5/ContextMeter-1.1.5.zip",
-  "sha256": "7b82e1a4fcdd21d8e4ac7c32188a01a2777421882448cd0b55cd0d93fa2ce214",
-  "size": 6896052,
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.6/ContextMeter-1.1.6.zip",
+  "sha256": "f528df1c16b753c841a6c2ac89f6f205fec8772d7668d1c4467651a5bf2e079a",
+  "size": 6896766,
   "minimumSystem": "14.0",
-  "notes": "**Quick start on the Loops tab.** Paste what you want done in plain words and click Work it out. ContextMeter picks a /goal (one job with a finish line), a /loop (work that repeats or waits) or a plain message, says why, and writes the text for you, with a \"Done when\" line for a goal. Send it to the session already working in that folder, or start a new one. It never presses Return for you.\n\n**Loops tab improvements.** A loop prompt you paste stays put and fills in Goal and Repo. Start loop hands the /loop to the session already working in that repo instead of opening a duplicate. The help explains when to use a goal and when to use a loop, and running goals now have clear End goal and Go to terminal buttons with tooltips.\n\n**iTerm tab status under tmux.** iTerm can show working, waiting or done on each Claude session's tab, but inside tmux most tabs stayed blank. If ContextMeter sees that, a card on the Sessions tab and a line in Settings, Sessions offer Fix it, which asks before changing anything.\n\n**Smaller fixes.** Copy and paste shortcuts work in every text box, the disk cleanup window opens at a normal height, and voice alerts can be muted from the playback bar."
+  "notes": "**Clearer iTerm tab status fix.** When you click Fix it, the dialog now says what each choice means. Fix and keep it (recommended) also adds two lines to your tmux config, so the tab status keeps working after tmux restarts. Fix until tmux restarts leaves that file alone, so after a reboot or once every tmux session is closed the tabs go blank again and the card comes back."
 }
