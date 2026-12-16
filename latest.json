@@ -1,10 +1,10 @@
 {
-  "version": "1.1.4",
-  "build": "2026.12.15.1702",
-  "published": "2026-12-15",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.4/ContextMeter-1.1.4.zip",
-  "sha256": "79f619d5f7a16beefa02b694e63593191af5dffe3f4c4be9e723d6aa3588c354",
-  "size": 6616555,
+  "version": "1.1.5",
+  "build": "2026.12.16.1029",
+  "published": "2026-12-16",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.5/ContextMeter-1.1.5.zip",
+  "sha256": "7b82e1a4fcdd21d8e4ac7c32188a01a2777421882448cd0b55cd0d93fa2ce214",
+  "size": 6896052,
   "minimumSystem": "14.0",
-  "notes": "**Disk space warnings.** ContextMeter checks your free disk space once a minute. When it drops under your line (50 GB unless you change it in Settings, Alerts), you get one notification and a card at the top of the panel.\n\n**Clean up safely.** The cleanup window lists what can go without losing anything: old build folders git ignores, Xcode build caches, download caches, pre-commit's leftover patch files, and simulators that can no longer run. Each has a checkbox and a line on what it costs to get back. It fills in as it scans, and nothing is deleted until you click Clean Up and confirm.\n\n**Where the rest of your space went.** A \"Worth a look yourself\" list shows your big folders, virtual machines, downloads and any large hidden folder ContextMeter doesn't recognise, each with Show in Finder. It never deletes these.\n\n**Settings in tabs.** Settings is now split into General, Alerts, Sessions and App, so it's quicker to find things.\n\n**Smaller fixes.** The Agent Activity timeline has a key for its colours, opening Settings can no longer freeze the app, and a warm-up run is never reopened as a lost session."
+  "notes": "**Quick start on the Loops tab.** Paste what you want done in plain words and click Work it out. ContextMeter picks a /goal (one job with a finish line), a /loop (work that repeats or waits) or a plain message, says why, and writes the text for you, with a \"Done when\" line for a goal. Send it to the session already working in that folder, or start a new one. It never presses Return for you.\n\n**Loops tab improvements.** A loop prompt you paste stays put and fills in Goal and Repo. Start loop hands the /loop to the session already working in that repo instead of opening a duplicate. The help explains when to use a goal and when to use a loop, and running goals now have clear End goal and Go to terminal buttons with tooltips.\n\n**iTerm tab status under tmux.** iTerm can show working, waiting or done on each Claude session's tab, but inside tmux most tabs stayed blank. If ContextMeter sees that, a card on the Sessions tab and a line in Settings, Sessions offer Fix it, which asks before changing anything.\n\n**Smaller fixes.** Copy and paste shortcuts work in every text box, the disk cleanup window opens at a normal height, and voice alerts can be muted from the playback bar."
 }
