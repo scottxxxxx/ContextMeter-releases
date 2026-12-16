@@ -1,10 +1,10 @@
 {
-  "version": "1.1.6",
-  "build": "2026.12.16.1235",
+  "version": "1.1.7",
+  "build": "2026.12.16.1309",
   "published": "2026-12-16",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.6/ContextMeter-1.1.6.zip",
-  "sha256": "f528df1c16b753c841a6c2ac89f6f205fec8772d7668d1c4467651a5bf2e079a",
-  "size": 6896766,
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.7/ContextMeter-1.1.7.zip",
+  "sha256": "044612647d7d611756779d4cf247e83dbbec5a73ff6ac2d9384f402cc82410a7",
+  "size": 6950111,
   "minimumSystem": "14.0",
-  "notes": "**Clearer iTerm tab status fix.** When you click Fix it, the dialog now says what each choice means. Fix and keep it (recommended) also adds two lines to your tmux config, so the tab status keeps working after tmux restarts. Fix until tmux restarts leaves that file alone, so after a reboot or once every tmux session is closed the tabs go blank again and the card comes back."
+  "notes": "**See what a finished goal did.** When Claude Code judges a /goal met, the Loops tab now lists it under Finished goals for a day: when it was met, how long it took, how many times the condition was checked, the tokens it used, and Claude Code's own verdict on why it counts as done. Show all opens the whole verdict, and Go to terminal takes you to the session."
 }
