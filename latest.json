@@ -1,10 +1,10 @@
 {
-  "version": "1.1.8",
-  "build": "2026.12.20.0131",
+  "version": "1.1.9",
+  "build": "2026.12.20.1502",
   "published": "2026-12-20",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.8/ContextMeter-1.1.8.zip",
-  "sha256": "7a1500ee5dc7285bee66a12d45a0d4a6bb917150eb3705db94187641f2d09bbc",
-  "size": 6953129,
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.9/ContextMeter-1.1.9.zip",
+  "sha256": "4fcc5b3ab1c39b19b76b763af6cbdc3135ecee1c45f6bd494ef2f6b288e8baa2",
+  "size": 6982269,
   "minimumSystem": "14.0",
-  "notes": "**Work it out uses GhostPour.** On the Loops tab, Work it out now sends your request to GhostPour's model, which picks /goal, /loop or a plain message and rewrites what you wrote: typos fixed, steps put in order, every constraint kept and nothing added, with a checkable \"Done when\" line for a goal. A line under the result says who decided, GhostPour or ContextMeter's own rules, and ContextMeter's own answer stands if GhostPour can't be reached.\n\n**Crash fix.** ContextMeter could quit on its own while a quick start message waited for a busy session to finish its turn. That's fixed."
+  "notes": "**Work it out shows GhostPour's answer.** The button now reads \"Asking GhostPour\u2026\" with a spinner until the rewritten request arrives, instead of flashing ContextMeter's own guess first. The answer stays put when you close the panel or quit, until you click Clear or work out something new.\n\n**A record of GhostPour replies.** ContextMeter keeps the last 10 GhostPour calls on your Mac (what was sent and what came back), so a reply can be checked later."
 }
