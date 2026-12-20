@@ -1,10 +1,10 @@
 {
-  "version": "1.1.7",
-  "build": "2026.12.16.1309",
-  "published": "2026-12-16",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.7/ContextMeter-1.1.7.zip",
-  "sha256": "044612647d7d611756779d4cf247e83dbbec5a73ff6ac2d9384f402cc82410a7",
-  "size": 6950111,
+  "version": "1.1.8",
+  "build": "2026.12.20.0131",
+  "published": "2026-12-20",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.8/ContextMeter-1.1.8.zip",
+  "sha256": "7a1500ee5dc7285bee66a12d45a0d4a6bb917150eb3705db94187641f2d09bbc",
+  "size": 6953129,
   "minimumSystem": "14.0",
-  "notes": "**See what a finished goal did.** When Claude Code judges a /goal met, the Loops tab now lists it under Finished goals for a day: when it was met, how long it took, how many times the condition was checked, the tokens it used, and Claude Code's own verdict on why it counts as done. Show all opens the whole verdict, and Go to terminal takes you to the session."
+  "notes": "**Work it out uses GhostPour.** On the Loops tab, Work it out now sends your request to GhostPour's model, which picks /goal, /loop or a plain message and rewrites what you wrote: typos fixed, steps put in order, every constraint kept and nothing added, with a checkable \"Done when\" line for a goal. A line under the result says who decided, GhostPour or ContextMeter's own rules, and ContextMeter's own answer stands if GhostPour can't be reached.\n\n**Crash fix.** ContextMeter could quit on its own while a quick start message waited for a busy session to finish its turn. That's fixed."
 }
