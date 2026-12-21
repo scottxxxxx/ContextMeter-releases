@@ -1,10 +1,10 @@
 {
-  "version": "1.1.9",
-  "build": "2026.12.20.1502",
-  "published": "2026-12-20",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.1.9/ContextMeter-1.1.9.zip",
-  "sha256": "4fcc5b3ab1c39b19b76b763af6cbdc3135ecee1c45f6bd494ef2f6b288e8baa2",
-  "size": 6982269,
+  "version": "1.2.0",
+  "build": "2026.12.21.1645",
+  "published": "2026-12-21",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.2.0/ContextMeter-1.2.0.zip",
+  "sha256": "9136fb7a4a8717e752e5b6f866c939c8cc2c041d306125b60a749fd232ba5010",
+  "size": 6984175,
   "minimumSystem": "14.0",
-  "notes": "**Work it out shows GhostPour's answer.** The button now reads \"Asking GhostPour\u2026\" with a spinner until the rewritten request arrives, instead of flashing ContextMeter's own guess first. The answer stays put when you close the panel or quit, until you click Clear or work out something new.\n\n**A record of GhostPour replies.** ContextMeter keeps the last 10 GhostPour calls on your Mac (what was sent and what came back), so a reply can be checked later."
+  "notes": "**Plan usage says how fresh it is.** The orange \"stale\" tag is gone. The plan usage heading now reads \"updated 5m ago\", using whichever source looked most recently (Claude Code or Claude Desktop), and turns orange only when the figures are more than 45 minutes old. Hover over it to see when each source last checked."
 }
