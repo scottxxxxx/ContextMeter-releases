@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "build": "2026.12.21.1645",
-  "published": "2026-12-21",
-  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.2.0/ContextMeter-1.2.0.zip",
-  "sha256": "9136fb7a4a8717e752e5b6f866c939c8cc2c041d306125b60a749fd232ba5010",
-  "size": 6984175,
+  "version": "1.2.1",
+  "build": "2026.12.23.1852",
+  "published": "2026-12-23",
+  "url": "https://github.com/scottxxxxx/ContextMeter-releases/releases/download/v1.2.1/ContextMeter-1.2.1.zip",
+  "sha256": "d7b89e97f4a9838342403dbeb762dff96c632b5a26152c0b91fcc72449e6cbe6",
+  "size": 6992232,
   "minimumSystem": "14.0",
-  "notes": "**Plan usage says how fresh it is.** The orange \"stale\" tag is gone. The plan usage heading now reads \"updated 5m ago\", using whichever source looked most recently (Claude Code or Claude Desktop), and turns orange only when the figures are more than 45 minutes old. Hover over it to see when each source last checked."
+  "notes": "**The cleanup window stops scanning again every time you open it.** A finished disk scan is kept for an hour, so opening Review and clean up inside that hour shows the list straight away. The top of the window says how old it is (\"Scanned 12m ago\"), and Scan again looks afresh.\n\n**Work it out leaves a finished command alone.** If the quick start text already starts with `/loop` or `/goal`, it goes in as you wrote it, on one line, and nothing is sent to GhostPour. It used to come back as `/loop /loop ...`.\n\n**A cut off GhostPour answer says so.** When a request is too long for GhostPour to rewrite in one reply, the note now says the answer was cut off partway, instead of saying it \"wasn't in the expected form\"."
 }
